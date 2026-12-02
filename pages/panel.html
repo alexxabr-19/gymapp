@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymApp - Panel</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <header class="bg-blue-600 text-white p-4 flex justify-between items-center">
+        <h1 class="text-2xl font-bold">GymApp</h1>
+
+        <button id="logoutBtn" class="bg-red-500 p-2 rounded">
+            Cerrar sesión
+        </button>
+    </header>
+
+    <main class="p-6">
+
+        <section class="bg-white p-4 rounded shadow mb-6">
+
+            <h2 class="text-xl font-bold mb-4">Inscribir socio</h2>
+
+            <form id="memberForm">
+
+                <label for="name">Nombre completo</label>
+                <input type="text" id="name" name="name" class="border rounded w-full p-2 mb-4" required>
+
+                <label for="document">Documento</label>
+                <input type="text" id="document" name="document" class="border rounded w-full p-2 mb-4" required>
+
+                <label for="birthDate">Fecha de nacimiento</label>
+                <input type="date" id="birthDate" name="birthDate" class="border rounded w-full p-2 mb-4" required>
+
+                <label for="plan">Plan</label>
+                <select id="plan" name="plan" class="border rounded w-full p-2 mb-4" required>
+
+                    <option value="">Seleccione un plan</option>
+                    <option value="Mensual">Mensual</option>
+                    <option value="Trimestral">Trimestral</option>
+                    <option value="Anual">Anual</option>
+
+                </select>
+
+                <button type="submit" id="submitBtn" class="bg-blue-600 text-white p-2 rounded">
+                    Inscribir
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="bg-white p-4 rounded shadow">
+
+            <h2 class="text-xl font-bold mb-4">Lista de socios</h2>
+
+            <div id="membersList"></div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
